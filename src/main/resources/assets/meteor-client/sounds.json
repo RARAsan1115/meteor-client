@@ -1,0 +1,34 @@
+{
+  "toggle_enable": {
+    "sounds": [
+      {
+        "name": "meteor-client:toggle_enable",
+        "stream": false
+      }
+    ]
+  },
+  "toggle_disable": {
+    "sounds": [
+      {
+        "name": "meteor-client:toggle_disable",
+        "stream": false
+      }
+    ]
+  },
+  "hachimi_enable": {
+    "sounds": [
+      {
+        "name": "meteor-client:hachimi_enable",
+        "stream": false
+      }
+    ]
+  },
+  "hachimi_disable": {
+    "sounds": [
+      {
+        "name": "meteor-client:hachimi_disable",
+        "stream": false
+      }
+    ]
+  }
+}
